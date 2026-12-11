@@ -23,3 +23,8 @@
 ### Ziele
 1. Ich schaffen an meine Freifach C++ weiter
 2. ich versuche mit dem ersten Kapitel fertig zu werden in meine Freifach
+
+## 6. Tag, 11.12.2026
+### Ziele
+1. Ich arbeite an dem Modul 162 darin schreibe ich mein Portfolio fertig
+2. Ich versuche auch noch komplexes konzeptionelles Datenmodell zu verstehen im 162 Modul
