@@ -28,3 +28,8 @@
 ### Ziele
 1. Ich arbeite an dem Modul 162 darin schreibe ich mein Portfolio fertig
 2. Ich versuche auch noch komplexes konzeptionelles Datenmodell zu verstehen im 162 Modul
+
+## 7. Tag, 18.12.2026
+### Ziele
+1. Ich versuche zu lernen: handeling textual Data in C++
+2. Wenn noch zeit übrig bleibt starte ich noch mit dem Modul 117
